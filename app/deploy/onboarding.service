@@ -1,0 +1,39 @@
+[Unit]
+Description=入职材料核对工作台（FastAPI，仅监听回环）
+Documentation=file:///opt/onboarding/app/deploy/DEPLOY.md
+# 网络就绪后再启动；Ollama 是软依赖，模型不可用时应用自动降级为 retrieval_only。
+After=network-online.target ollama.service
+Wants=network-online.target
+# 拉模型较慢时不阻塞启动。
+
+[Service]
+Type=simple
+User=onboarding
+Group=onboarding
+WorkingDirectory=/opt/onboarding/app
+Environment=ONBOARDING_CONFIG=/etc/onboarding/config.yaml
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/onboarding/venv/bin/python -m onboarding.cli --config /etc/onboarding/config.yaml serve
+
+# 故障重启：崩溃、被 OOM 杀掉、机器重启都自动拉起。
+Restart=always
+RestartSec=3
+# 防止配置错误导致无限重启刷日志：300 秒内超过 10 次则停下等待人工介入。
+StartLimitIntervalSec=300
+StartLimitBurst=10
+TimeoutStopSec=15
+
+# 最小权限：只允许写持久化数据目录，代码与配置只读。
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+ReadWritePaths=/var/lib/onboarding
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

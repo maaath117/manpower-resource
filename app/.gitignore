@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+data/
+__pycache__/
+*.pyc
+
+storage/
+deploy/seed_accounts.py
+deploy/seed-accounts.json
+*.sqlite3*
+.env

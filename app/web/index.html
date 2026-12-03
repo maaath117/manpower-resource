@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>入职材料工作台</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/workbench.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/" aria-label="入职材料工作台首页">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      入职材料工作台
+    </a>
+    <div class="top-right">
+      <span class="health" id="health"><span class="dot"></span><span>正在检测服务</span></span>
+      <button id="logout" class="quiet" type="button" hidden>退出</button>
+    </div>
+  </header>
+  <main>
+    <section id="login" class="login">
+      <div class="login-intro">
+        <div class="label">跨区域员工入职材料协同</div>
+        <h1>入职材料核对</h1>
+        <p>按有效规则核对缺项，查看原始出处，并记录每一步人工复核。</p>
+        <div class="login-flow" aria-label="工作流程">
+          <span>导入脱敏快照</span><span>核对材料</span><span>人工确认</span>
+        </div>
+      </div>
+      <div class="login-card">
+        <h2>登录工作台</h2>
+        <form id="login-form">
+          <label>访问密钥<input id="token" type="password" autocomplete="off" required minlength="40"
+                                placeholder="粘贴账号的 token"></label>
+          <button type="submit">登录</button>
+        </form>
+        <p class="muted">使用平台管理员分配的密钥。</p>
+        <div id="login-error" class="notice danger" role="alert" hidden></div>
+      </div>
+    </section>
+    <section id="desk" class="desk" hidden>
+      <aside class="rail">
+        <div class="identity">
+          <span id="role" class="role"></span>
+          <span id="account"></span>
+        </div>
+        <label id="project-field">当前项目<select id="project"></select></label>
+        <nav id="nav" aria-label="工作台导航"></nav>
+      </aside>
+      <article class="workspace">
+        <div class="section-heading">
+          <div id="scope" class="label"></div>
+          <h1 id="title"></h1>
+        </div>
+        <div id="notice" class="notice" role="status" hidden></div>
+        <div id="view"></div>
+      </article>
+    </section>
+  </main>
+  <footer id="deployment">本机试点 · 上海外服演练场景</footer>
+</body>
+</html>

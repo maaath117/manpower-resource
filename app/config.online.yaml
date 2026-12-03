@@ -1,0 +1,16 @@
+# 外部演练实例。使用独立数据库，线上只开放已预置的合成导出。
+server:
+  host: 127.0.0.1
+  port: 8766
+  max_body_bytes: 8388608
+  requests_per_minute: 300
+  public_demo: true
+storage:
+  database: data/online/pilot.sqlite3
+  max_snapshot_age_hours: 168
+  review_hours: 24
+ollama:
+  url: http://127.0.0.1:11434
+  model: qwen2.5:1.5b
+  timeout_seconds: 45
+  context_sources: 6

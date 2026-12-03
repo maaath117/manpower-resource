@@ -1,0 +1,15 @@
+# 单机试点配置。账号访问密钥由服务端生成，数据库只保存摘要。
+server:  # 默认只在当前电脑提供访问。
+  host: 127.0.0.1
+  port: 8765
+  max_body_bytes: 8388608
+  requests_per_minute: 300
+storage:  # 与只读交接资料隔离。
+  database: data/pilot.sqlite3
+  max_snapshot_age_hours: 168
+  review_hours: 24
+ollama:  # 推理连接强制为本机回环地址。
+  url: http://127.0.0.1:11434
+  model: qwen2.5:1.5b
+  timeout_seconds: 45
+  context_sources: 6

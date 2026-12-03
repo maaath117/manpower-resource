@@ -1,0 +1,11 @@
+[Unit]
+Description=每周一 03:20 刷新演练快照，防止 7 天时效到期
+
+[Timer]
+OnCalendar=Mon 03:20
+# 机器停机错过时间点后，开机补跑一次。
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

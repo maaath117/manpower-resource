@@ -1,0 +1,18 @@
+[Unit]
+Description=刷新入职核对演练快照（保留账号与审计）
+After=network.target
+
+[Service]
+Type=oneshot
+User=onboarding
+Group=onboarding
+WorkingDirectory=/opt/onboarding/app
+Environment=ONBOARDING_CONFIG=/etc/onboarding/config.yaml
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/onboarding/venv/bin/python deploy/refresh-demo-snapshot.py
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/onboarding
+UMask=0077

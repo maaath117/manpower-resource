@@ -1,0 +1,2005 @@
+[
+  {
+    "id": "GO-2026-6940",
+    "summary": "Unbounded allocation from peer-declared frame length in github.com/gobwas/ws",
+    "details": "ws.ReadFrame, ws.MustReadFrame, and the wsutil message readers allocate a buffer of the payload length declared in the frame header before reading any payload bytes. A remote unauthenticated peer can send a frame header declaring a large payload length and cause an out-of-memory crash.",
+    "aliases": [
+      "GHSA-4xr6-hc3h-f6jq"
+    ],
+    "modified": "2026-11-23T20:30:11.841990316Z",
+    "published": "2026-11-23T20:02:25Z",
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2026-6940"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/gobwas/ws/security/advisories/GHSA-4xr6-hc3h-f6jq"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/gobwas/ws/commit/6b485812604c20a7174f3d68a64379121bcddfe2"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/gobwas/ws/pull/229"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://github.com/gobwas/ws/issues/223"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/gobwas/ws",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/gobwas/ws"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.5.0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "github.com/gobwas/ws/wsutil",
+              "symbols": [
+                "CipherReader.Read",
+                "ControlHandler.Handle",
+                "ControlHandler.HandleClose",
+                "ControlHandler.HandlePing",
+                "ControlHandler.HandlePong",
+                "ControlWriter.Flush",
+                "ControlWriter.Write",
+                "DebugDialer.Dial",
+                "DebugUpgrader.Upgrade",
+                "HandleClientControlMessage",
+                "HandleControlMessage",
+                "HandleServerControlMessage",
+                "NextReader",
+                "ReadClientBinary",
+                "ReadClientData",
+                "ReadClientMessage",
+                "ReadClientText",
+                "ReadData",
+                "ReadMessage",
+                "ReadServerBinary",
+                "ReadServerData",
+                "ReadServerMessage",
+                "ReadServerText",
+                "Reader.Discard",
+                "Reader.NextFrame",
+                "Reader.Read",
+                "Reader.reset",
+                "UTF8Reader.Read",
+                "WriteClientBinary",
+                "WriteClientMessage",
+                "WriteClientText",
+                "WriteMessage",
+                "WriteServerBinary",
+                "WriteServerMessage",
+                "WriteServerText",
+                "Writer.Flush",
+                "Writer.FlushFragment",
+                "Writer.ReadFrom",
+                "Writer.Write",
+                "Writer.WriteThrough",
+                "prefetchResponseReader.Read",
+                "readData",
+                "rwConn.Read",
+                "rwConn.Write"
+              ]
+            },
+            {
+              "symbols": [
+                "MustReadFrame",
+                "ReadFrame"
+              ],
+              "path": "github.com/gobwas/ws"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-6940.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.2",
+    "credits": [
+      {
+        "name": "AdamMagued"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7150",
+    "summary": "Unbounded decompression memory amplification in github.com/gobwas/ws/wsflate",
+    "details": "The wsflate package decompresses permessage-deflate WebSocket payloads without a configurable limit on the inflated output size. Wire-level frame and message limits apply only to compressed bytes, allowing a peer that negotiates permessage-deflate compression to amplify memory allocation by up to ~1000x per message and cause denial of service.",
+    "aliases": [
+      "GHSA-w3c3-gp3p-3wxm"
+    ],
+    "modified": "2026-12-16T22:00:16.639209496Z",
+    "published": "2026-12-16T21:36:09Z",
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2026-7150"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/gobwas/ws/security/advisories/GHSA-w3c3-gp3p-3wxm"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/gobwas/ws/commit/b22b37b1ab067ccf034e8aec560c5e327f417f33"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/gobwas/ws/pull/250"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/gobwas/ws/releases/tag/v1.6.0"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/gobwas/ws",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/gobwas/ws"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "1.1.0"
+              },
+              {
+                "fixed": "1.6.0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "github.com/gobwas/ws/wsflate",
+              "symbols": [
+                "DecompressFrame",
+                "DecompressFrameBuffer",
+                "Helper.Decompress",
+                "Helper.DecompressFrame",
+                "Helper.DecompressFrameBuffer",
+                "Helper.DecompressTo",
+                "Reader.Read"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7150.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3"
+  },
+  {
+    "id": "GO-2026-5932",
+    "summary": "The golang.org/x/crypto/openpgp package is unmaintained, unsafe by design, and has known security issues",
+    "details": "The golang.org/x/crypto/openpgp package is unsafe by design, has numerous known security issues, is not maintained, and should not be used.\n\nIf you are required to interoperate with OpenPGP systems and need a maintained package, consider github.com/ProtonMail/go-crypto/openpgp which is a maintained fork that aims to be a drop-in replacement for this package.",
+    "modified": "2026-11-02T22:15:06.677088389Z",
+    "published": "2026-07-07T22:15:29Z",
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-5932",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/44226"
+      },
+      {
+        "type": "WEB",
+        "url": "https://go.dev/issue/81227"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "golang.org/x/crypto",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/golang.org/x/crypto"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.58.1-0.20261009181718-2f1f834330b2"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "golang.org/x/crypto/openpgp"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/packet"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/armor"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/clearsign"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/errors"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/elgamal"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/s2k"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-5932.json"
+        }
+      },
+      {
+        "package": {
+          "name": "golang.org/x/crypto/openpgp",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/golang.org/x/crypto/openpgp"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "golang.org/x/crypto/openpgp"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/packet"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/armor"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/clearsign"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/errors"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/elgamal"
+            },
+            {
+              "path": "golang.org/x/crypto/openpgp/s2k"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-5932.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.2"
+  },
+  {
+    "id": "GO-2026-6860",
+    "summary": "Avoid quadratic complexity when coalescing text nodes in html in golang.org/x/net",
+    "details": "When coalescing adjacent text nodes in addText and fosterParent, appending to an existing TextNode's Data via string concatenation (n.Data += text) reallocated and copied the accumulated string on every token. Inputs containing many short text runs separated by ignored end tags (such as \"a</x>\") caused O(n^2) allocations and byte copies.\n\nAccumulate coalesced text in per-node byte slices during parsing and materialize Data strings once at the end of parse.",
+    "aliases": [
+      "CVE-2026-78661"
+    ],
+    "modified": "2026-12-08T03:42:32.982878199Z",
+    "published": "2026-10-27T21:16:18Z",
+    "related": [
+      "RHSA-2026:109640"
+    ],
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-6860",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/849365"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/82224"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "golang.org/x/net",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/golang.org/x/net"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.62.0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "symbols": [
+                "Parse",
+                "ParseFragment",
+                "ParseFragmentWithOptions",
+                "ParseWithOptions",
+                "parser.addText",
+                "parser.fosterParent",
+                "parser.parse"
+              ],
+              "path": "golang.org/x/net/html"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-6860.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.2",
+    "credits": [
+      {
+        "name": "Markus Magnuson"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-6866",
+    "summary": "Check all ancestor namespace transitions when rendering raw text in html in golang.org/x/net",
+    "details": "In childTextNodesAreLiteral, walking up the tree previously stopped at the nearest foreign ancestor once an HTML integration point was found. However, that integration point may itself be a descendant of an element that was foster-parented into a foreign namespace (such as <mglyph> or <malignmark> fostered under <mtext>), causing a parser to resolve the subtree in a different foreign namespace upon re-parsing the rendered output.\n\nContinue walking the full ancestor chain and verify that every transition from a non-empty namespace occurs at an HTML integration point before emitting literal text.",
+    "aliases": [
+      "CVE-2026-97045"
+    ],
+    "modified": "2026-10-27T21:45:08.978077289Z",
+    "published": "2026-10-27T21:16:18Z",
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-6866",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/855121"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/82622"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "golang.org/x/net",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/golang.org/x/net"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.62.0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "golang.org/x/net/html",
+              "symbols": [
+                "Render",
+                "childTextNodesAreLiteral"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-6866.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.2",
+    "credits": [
+      {
+        "name": "Ali Sherif (https://www.linkedin.com/in/ali-sherif-13812b276)"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7051",
+    "summary": "Excessive CPU consumption in IDNA processing in net/http",
+    "details": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+    "aliases": [
+      "CVE-2026-97044"
+    ],
+    "modified": "2026-12-10T22:00:15.016958313Z",
+    "published": "2026-12-08T23:02:11Z",
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2026-7051"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/851666"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/851765"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/868821"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/868822"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/82374"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.12"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http",
+              "symbols": [
+                "Request.write",
+                "http2authorityAddr",
+                "idnaASCII"
+              ]
+            },
+            {
+              "path": "net/http/internal/httpcommon",
+              "symbols": [
+                "EncodeHeaders"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7051.json"
+        }
+      },
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http",
+              "symbols": [
+                "Client.CloseIdleConnections",
+                "Client.Do",
+                "Client.Get",
+                "Client.Head",
+                "Client.Post",
+                "Client.PostForm",
+                "ClientConn.Close",
+                "ClientConn.RoundTrip",
+                "Get",
+                "Head",
+                "Post",
+                "PostForm",
+                "Request.Write",
+                "Request.WriteProxy",
+                "Request.write",
+                "Transport.CloseIdleConnections",
+                "Transport.NewClientConn",
+                "Transport.RoundTrip",
+                "http1ClientConn.Close",
+                "http1ClientConn.RoundTrip",
+                "http2ClientConn.RoundTrip",
+                "http2RoundTripper.RoundTrip",
+                "idnaASCII",
+                "shouldCopyHeaderOnRedirect"
+              ]
+            },
+            {
+              "path": "net/http/internal/http2",
+              "symbols": [
+                "ClientConn.RoundTrip",
+                "NetHTTPClientConn.RoundTrip",
+                "Transport.AddConn",
+                "Transport.RoundTrip",
+                "Transport.RoundTripOpt",
+                "authorityAddr"
+              ]
+            },
+            {
+              "path": "net/http/internal/httpcommon",
+              "symbols": [
+                "EncodeHeaders"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7051.json"
+        }
+      },
+      {
+        "package": {
+          "name": "golang.org/x/net",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/golang.org/x/net"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.64.0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "golang.org/x/net/idna",
+              "symbols": [
+                "Profile.ToASCII",
+                "Profile.ToUnicode",
+                "ToASCII",
+                "ToUnicode",
+                "encode"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7051.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3",
+    "credits": [
+      {
+        "name": "KC1zs4 (https://github.com/KC1zs4)"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7052",
+    "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+    "details": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+    "aliases": [
+      "CVE-2026-97047"
+    ],
+    "modified": "2026-12-10T22:00:10.303806871Z",
+    "published": "2026-12-08T23:02:11Z",
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-7052",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/862201"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/868107"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/868481"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/868821"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/82948"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.12"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http",
+              "symbols": [
+                "http2responseWriterState.declareTrailer",
+                "http2responseWriterState.promoteUndeclaredTrailers",
+                "http2responseWriterState.writeChunk"
+              ]
+            },
+            {
+              "path": "net/http/httputil",
+              "symbols": [
+                "ReverseProxy.ServeHTTP"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7052.json"
+        }
+      },
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http/httputil",
+              "symbols": [
+                "ClientConn.Do",
+                "ClientConn.Read",
+                "ClientConn.Write",
+                "DumpRequest",
+                "DumpRequestOut",
+                "DumpResponse",
+                "ProxyRequest.SetXForwarded",
+                "ReverseProxy.ServeHTTP",
+                "ServerConn.Read",
+                "ServerConn.Write",
+                "maxLatencyWriter.Write"
+              ]
+            },
+            {
+              "symbols": [
+                "ClientConn.Close",
+                "ClientConn.Ping",
+                "ClientConn.RoundTrip",
+                "ClientConn.Shutdown",
+                "Framer.ReadFrame",
+                "Framer.ReadFrameForHeader",
+                "Framer.ReadFrameHeader",
+                "Framer.WriteContinuation",
+                "Framer.WriteData",
+                "Framer.WriteDataPadded",
+                "Framer.WriteGoAway",
+                "Framer.WriteHeaders",
+                "Framer.WritePing",
+                "Framer.WritePriority",
+                "Framer.WritePriorityUpdate",
+                "Framer.WritePushPromise",
+                "Framer.WriteRSTStream",
+                "Framer.WriteRawFrame",
+                "Framer.WriteSettings",
+                "Framer.WriteSettingsAck",
+                "Framer.WriteWindowUpdate",
+                "NetHTTPClientConn.Close",
+                "NetHTTPClientConn.Ping",
+                "NetHTTPClientConn.RoundTrip",
+                "ReadFrameHeader",
+                "Server.GracefulShutdown",
+                "Server.ServeConn",
+                "SettingsFrame.ForeachSetting",
+                "Transport.AddConn",
+                "Transport.CloseIdleConnections",
+                "Transport.NewClientConn",
+                "Transport.RoundTrip",
+                "Transport.RoundTripOpt",
+                "bufferedWriter.Flush",
+                "bufferedWriter.Write",
+                "bufferedWriterTimeoutWriter.Write",
+                "chunkWriter.Write",
+                "clientConnPool.GetClientConn",
+                "gzipReader.Close",
+                "gzipReader.Read",
+                "noDialClientConnPool.GetClientConn",
+                "requestBody.Close",
+                "responseWriter.Flush",
+                "responseWriter.FlushError",
+                "responseWriter.Push",
+                "responseWriter.Write",
+                "responseWriter.WriteHeader",
+                "responseWriter.WriteString",
+                "responseWriterState.declareTrailer",
+                "responseWriterState.promoteUndeclaredTrailers",
+                "responseWriterState.writeChunk",
+                "serve400Handler.ServeHTTP",
+                "serverConn.Flush",
+                "stickyErrWriter.Write",
+                "transportResponseBody.Close",
+                "transportResponseBody.Read"
+              ],
+              "path": "net/http/internal/http2"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7052.json"
+        }
+      },
+      {
+        "package": {
+          "name": "golang.org/x/net",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/golang.org/x/net"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.64.0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "golang.org/x/net/http2",
+              "symbols": [
+                "responseWriterState.declareTrailer",
+                "responseWriterState.promoteUndeclaredTrailers",
+                "responseWriterState.writeChunk"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7052.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3",
+    "credits": [
+      {
+        "name": "Thinnawarth Mathuros (benzdeus)"
+      }
+    ]
+  },
+  {
+    "id": "GO-2025-3557",
+    "summary": "Ollama Allocation of Resources Without Limits or Throttling vulnerability in github.com/ollama/ollama",
+    "details": "Ollama Allocation of Resources Without Limits or Throttling vulnerability in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2025-0315",
+      "GHSA-fccc-8m69-8r78"
+    ],
+    "modified": "2026-06-30T19:59:22.975958915Z",
+    "published": "2025-03-31T17:03:53Z",
+    "related": [
+      "CGA-c2wp-f5w8-p8p5"
+    ],
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2025-3557",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-fccc-8m69-8r78"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/da414d29-b55a-496f-b135-17e0fcec67bc"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3557.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-3558",
+    "summary": "Ollama Allows Out-of-Bounds Read in github.com/ollama/ollama",
+    "details": "Ollama Allows Out-of-Bounds Read in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2024-12055",
+      "GHSA-89qx-m49c-8crf"
+    ],
+    "modified": "2026-06-26T18:59:15.657739741Z",
+    "published": "2025-03-31T17:03:53Z",
+    "related": [
+      "CGA-rp78-v53p-m83p"
+    ],
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2025-3558"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-89qx-m49c-8crf"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/7b111d55-8215-4727-8807-c5ed4cf1bfbe"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3558.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-3559",
+    "summary": "Ollama Divide By Zero vulnerability in github.com/ollama/ollama",
+    "details": "Ollama Divide By Zero vulnerability in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2025-0317",
+      "GHSA-9gcr-28rp-cc24"
+    ],
+    "modified": "2026-06-30T19:59:22.819212704Z",
+    "published": "2025-03-31T17:03:53Z",
+    "related": [
+      "CGA-q2xv-4cj5-h5j2"
+    ],
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2025-3559"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-9gcr-28rp-cc24"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/a9951bca-9bd8-49b2-b143-4cd4219f9fa0"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3559.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-3582",
+    "summary": "Ollama Denial of Service (DoS) via Null Pointer Dereference in github.com/ollama/ollama",
+    "details": "Ollama Denial of Service (DoS) via Null Pointer Dereference in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2025-0312",
+      "GHSA-p2wh-w96x-w232"
+    ],
+    "modified": "2026-06-30T19:59:23.274236675Z",
+    "published": "2025-04-01T21:39:54Z",
+    "related": [
+      "CGA-j73v-rw86-3rfp"
+    ],
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2025-3582",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-p2wh-w96x-w232"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/522c87b6-a7ac-41b2-84f3-62fd58921f21"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3582.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-3689",
+    "summary": "Ollama Divide by Zero Vulnerability in github.com/ollama/ollama",
+    "details": "Ollama Divide by Zero Vulnerability in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2024-8063",
+      "GHSA-2xf2-gjm6-g2c6"
+    ],
+    "modified": "2026-06-27T18:29:23.488799163Z",
+    "published": "2025-05-15T19:45:07Z",
+    "related": [
+      "CGA-43f5-wr5m-xcpp"
+    ],
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2025-3689"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-2xf2-gjm6-g2c6"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://github.com/ollama/ollama/issues/8020"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/fd8e1ed6-21d2-4c9e-8395-2098f11b7db9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3689.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-3695",
+    "summary": "Ollama Server Vulnerable to Denial of Service (DoS) Attack in github.com/ollama/ollama",
+    "details": "Ollama Server Vulnerable to Denial of Service (DoS) Attack in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2025-1975",
+      "GHSA-wrh5-cmwx-q2qr"
+    ],
+    "modified": "2026-06-10T12:11:03.946507195Z",
+    "published": "2025-05-22T16:50:31Z",
+    "related": [
+      "CGA-63jp-hpjv-73mh"
+    ],
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2025-3695"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-wrh5-cmwx-q2qr"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/921ba5d4-f1d0-4c66-9764-4f72dffe7acd"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3695.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-3824",
+    "summary": "Ollama vulnerable to Cross-Domain Token Exposure in github.com/ollama/ollama",
+    "details": "Ollama vulnerable to Cross-Domain Token Exposure in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2025-51471",
+      "GHSA-x9hg-5q6g-q3jr"
+    ],
+    "modified": "2026-06-10T12:11:14.407643832Z",
+    "published": "2025-07-30T21:37:48Z",
+    "related": [
+      "CGA-6crq-pcpr-mxc6"
+    ],
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2025-3824"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-x9hg-5q6g-q3jr"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/ollama/ollama/pull/10750"
+      },
+      {
+        "type": "WEB",
+        "url": "https://www.gecko.security/blog/cve-2025-51471"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-3824.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2025-4251",
+    "summary": "Ollama has missing authentication enabling attackers to perform model management operations in github.com/ollama/ollama",
+    "details": "Ollama has missing authentication enabling attackers to perform model management operations in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2025-63389",
+      "GHSA-f6mr-38g8-39rg"
+    ],
+    "modified": "2026-08-07T08:12:00.683324652Z",
+    "published": "2026-01-14T19:15:43Z",
+    "related": [
+      "CGA-4cc2-c878-8jm9"
+    ],
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2025-4251",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-f6mr-38g8-39rg"
+      },
+      {
+        "type": "WEB",
+        "url": "https://gist.github.com/Cristliu/48dae561696374744d9fced07a544ecd"
+      },
+      {
+        "type": "WEB",
+        "url": "https://github.com/ollama/ollama/issues"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {},
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2025-4251.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.3"
+  },
+  {
+    "id": "GO-2026-5750",
+    "summary": "Ollama is Vulnerable to Path Traversal in github.com/ollama/ollama",
+    "details": "Ollama is Vulnerable to Path Traversal in github.com/ollama/ollama",
+    "aliases": [
+      "CVE-2026-7020",
+      "GHSA-x99g-8v8j-25j2"
+    ],
+    "modified": "2026-07-27T17:00:22.566928087Z",
+    "published": "2026-07-27T16:28:49Z",
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-5750",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-x99g-8v8j-25j2"
+      },
+      {
+        "type": "WEB",
+        "url": "https://vuldb.com/submit/797576"
+      },
+      {
+        "type": "WEB",
+        "url": "https://vuldb.com/vuln/359599"
+      },
+      {
+        "type": "WEB",
+        "url": "https://vuldb.com/vuln/359599/cti"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "github.com/ollama/ollama",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/github.com/ollama/ollama"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "github.com/ollama/ollama/x/imagegen/transfer"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-5750.json"
+        }
+      }
+    ],
+    "schema_version": "1.7.5"
+  },
+  {
+    "id": "GO-2026-6859",
+    "summary": "HTTP/1 server crash due to MaxBytesReader header race in net/http",
+    "details": "For HTTP/1 servers, when MaxBytesReader's limit is exceeded, \"Connection: close\" header is automatically set without synchronization, which might race with another header being set explicitly in the server handler. As a result, an HTTP/1 server that utilizes MaxBytesReader or MaxBytesHandler can crash due to runtime panic if its handler reads the request body concurrently with writing the response header.",
+    "aliases": [
+      "BIT-golang-2026-97054",
+      "CVE-2026-97054"
+    ],
+    "modified": "2026-11-27T06:55:58.276140706Z",
+    "published": "2026-11-11T02:51:11Z",
+    "related": [
+      "RHSA-2026:101231",
+      "RHSA-2026:102586",
+      "RHSA-2026:102587",
+      "RHSA-2026:102592",
+      "RHSA-2026:99003",
+      "RHSA-2026:99004"
+    ],
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-6859",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/862185"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/82563"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.11"
+              },
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.4"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http",
+              "symbols": [
+                "CanonicalHeaderKey",
+                "Client.CloseIdleConnections",
+                "Client.Do",
+                "Client.Get",
+                "Client.Head",
+                "Client.Post",
+                "Client.PostForm",
+                "ClientConn.Close",
+                "ClientConn.RoundTrip",
+                "Cookie.String",
+                "Cookie.Valid",
+                "CrossOriginProtection.AddInsecureBypassPattern",
+                "CrossOriginProtection.AddTrustedOrigin",
+                "CrossOriginProtection.Check",
+                "Dir.Open",
+                "Error",
+                "Get",
+                "Handle",
+                "HandleFunc",
+                "HandlerFunc.ServeHTTP",
+                "Head",
+                "Header.Add",
+                "Header.Del",
+                "Header.Get",
+                "Header.Set",
+                "Header.Values",
+                "Header.Write",
+                "Header.WriteSubset",
+                "ListenAndServe",
+                "ListenAndServeTLS",
+                "NewRequest",
+                "NewRequestWithContext",
+                "NotFound",
+                "ParseCookie",
+                "ParseSetCookie",
+                "ParseTime",
+                "Post",
+                "PostForm",
+                "ProxyFromEnvironment",
+                "ReadRequest",
+                "ReadResponse",
+                "Redirect",
+                "Request.AddCookie",
+                "Request.BasicAuth",
+                "Request.Cookie",
+                "Request.Cookies",
+                "Request.CookiesNamed",
+                "Request.FormFile",
+                "Request.FormValue",
+                "Request.MultipartReader",
+                "Request.ParseForm",
+                "Request.ParseMultipartForm",
+                "Request.PostFormValue",
+                "Request.Referer",
+                "Request.SetBasicAuth",
+                "Request.UserAgent",
+                "Request.Write",
+                "Request.WriteProxy",
+                "Response.Cookies",
+                "Response.Location",
+                "Response.Write",
+                "ResponseController.EnableFullDuplex",
+                "ResponseController.Flush",
+                "ResponseController.Hijack",
+                "ResponseController.SetReadDeadline",
+                "ResponseController.SetWriteDeadline",
+                "Serve",
+                "ServeContent",
+                "ServeFile",
+                "ServeFileFS",
+                "ServeMux.Handle",
+                "ServeMux.HandleFunc",
+                "ServeMux.ServeHTTP",
+                "ServeTLS",
+                "Server.Close",
+                "Server.ListenAndServe",
+                "Server.ListenAndServeTLS",
+                "Server.Serve",
+                "Server.ServeTLS",
+                "Server.SetKeepAlivesEnabled",
+                "Server.Shutdown",
+                "SetCookie",
+                "Transport.CancelRequest",
+                "Transport.Clone",
+                "Transport.CloseIdleConnections",
+                "Transport.NewClientConn",
+                "Transport.RoundTrip",
+                "body.Close",
+                "body.Read",
+                "bodyEOFSignal.Close",
+                "bodyEOFSignal.Read",
+                "bodyLocked.Read",
+                "bufioFlushWriter.Write",
+                "cancelTimerBody.Close",
+                "cancelTimerBody.Read",
+                "checkConnErrorWriter.Write",
+                "chunkWriter.Write",
+                "connReader.Read",
+                "connectMethodKey.String",
+                "expectContinueReader.Close",
+                "expectContinueReader.Read",
+                "extraHeader.Write",
+                "fileHandler.ServeHTTP",
+                "fileTransport.RoundTrip",
+                "globalOptionsHandler.ServeHTTP",
+                "gzipReader.Close",
+                "gzipReader.Read",
+                "http1ClientConn.Close",
+                "http1ClientConn.RoundTrip",
+                "http2ClientConn.RoundTrip",
+                "http2Handler.ServeHTTP",
+                "http2ResponseWriter.Flush",
+                "http2ResponseWriter.FlushError",
+                "http2ResponseWriter.Push",
+                "http2RoundTripper.RoundTrip",
+                "http3ServerHandler.ServeHTTP",
+                "initALPNRequest.ServeHTTP",
+                "loggingConn.Close",
+                "loggingConn.Read",
+                "loggingConn.Write",
+                "maxBytesReader.Close",
+                "maxBytesReader.Read",
+                "onceCloseListener.Close",
+                "persistConn.Read",
+                "persistConnWriter.ReadFrom",
+                "persistConnWriter.Write",
+                "populateResponse.Write",
+                "populateResponse.WriteHeader",
+                "readTrackingBody.Close",
+                "readTrackingBody.Read",
+                "readWriteCloserBody.CloseWrite",
+                "readWriteCloserBody.Read",
+                "redirectHandler.ServeHTTP",
+                "response.Flush",
+                "response.FlushError",
+                "response.Hijack",
+                "response.ReadFrom",
+                "response.Write",
+                "response.WriteHeader",
+                "response.WriteString",
+                "serverHandler.ServeHTTP",
+                "socksDialer.DialWithConn",
+                "socksUsernamePassword.Authenticate",
+                "stringWriter.WriteString",
+                "timeoutHandler.ServeHTTP",
+                "timeoutWriter.Write",
+                "timeoutWriter.WriteHeader",
+                "transportReadFromServerError.Error",
+                "unencryptedHTTP2Request.ServeHTTP"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-6859.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.2",
+    "credits": [
+      {
+        "name": "Jakub Ciolek (https://ciolek.dev)"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7037",
+    "summary": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart",
+    "details": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+    "aliases": [
+      "CVE-2026-97048"
+    ],
+    "modified": "2026-12-10T22:15:14.669790536Z",
+    "published": "2026-12-08T23:02:11Z",
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-7037",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/870223"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/83243"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.12"
+              },
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "mime/multipart",
+              "symbols": [
+                "Part.FileName",
+                "Part.FormName",
+                "Part.parseContentDisposition",
+                "Reader.ReadForm"
+              ]
+            },
+            {
+              "symbols": [
+                "Request.FormFile",
+                "Request.FormValue",
+                "Request.MultipartReader",
+                "Request.ParseForm",
+                "Request.ParseMultipartForm",
+                "Request.PostFormValue",
+                "Request.multipartReader",
+                "parsePostForm"
+              ],
+              "path": "net/http"
+            },
+            {
+              "symbols": [
+                "ReverseProxy.ServeHTTP",
+                "ReverseProxy.flushInterval"
+              ],
+              "path": "net/http/httputil"
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7037.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3",
+    "credits": [
+      {
+        "name": "Anthropic and Ada Logics"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7038",
+    "summary": "Excessive memory consumption from unused JSON errors in decoding in encoding/json",
+    "details": "When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.",
+    "aliases": [
+      "CVE-2026-97050"
+    ],
+    "modified": "2026-12-11T22:15:12.960765481Z",
+    "published": "2026-12-08T23:02:11Z",
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2026-7038"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/870225"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/871243"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/83251"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "encoding/json",
+              "symbols": [
+                "Decoder.Decode",
+                "Unmarshal"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7038.json"
+        }
+      },
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "encoding/json/v2",
+              "symbols": [
+                "Marshal",
+                "MarshalEncode",
+                "MarshalWrite",
+                "Unmarshal",
+                "UnmarshalDecode",
+                "UnmarshalRead",
+                "newUnmarshalErrorAfter",
+                "newUnmarshalErrorBefore"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7038.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3",
+    "credits": [
+      {
+        "name": "Anthropic and Ada Logics"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7039",
+    "summary": "Small field names can pin large Content-Disposition headers in memory in mime/multipart",
+    "details": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+    "aliases": [
+      "CVE-2026-97049"
+    ],
+    "modified": "2026-12-10T22:00:09.404096303Z",
+    "published": "2026-12-08T23:02:11Z",
+    "database_specific": {
+      "review_status": "REVIEWED",
+      "url": "https://pkg.go.dev/vuln/GO-2026-7039"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/870224"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/83244"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.12"
+              },
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "mime/multipart",
+              "symbols": [
+                "Part.FileName",
+                "Part.FormName",
+                "Part.parseContentDisposition",
+                "Reader.ReadForm"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7039.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3",
+    "credits": [
+      {
+        "name": "SecBuddy (with Hy4 @HY-CyberTeam) of Tencent @KeenSecurityLab"
+      }
+    ]
+  },
+  {
+    "id": "GO-2026-7049",
+    "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
+    "details": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+    "aliases": [
+      "CVE-2026-97053"
+    ],
+    "modified": "2026-12-10T22:15:14.930793163Z",
+    "published": "2026-12-08T23:02:11Z",
+    "database_specific": {
+      "url": "https://pkg.go.dev/vuln/GO-2026-7049",
+      "review_status": "REVIEWED"
+    },
+    "references": [
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/865947"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/867325"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/865664"
+      },
+      {
+        "type": "REPORT",
+        "url": "https://go.dev/issue/83349"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "stdlib",
+          "ecosystem": "Go",
+          "purl": "pkg:golang/stdlib"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.26.12"
+              },
+              {
+                "introduced": "1.27.0-0"
+              },
+              {
+                "fixed": "1.27.5"
+              }
+            ]
+          }
+        ],
+        "ecosystem_specific": {
+          "imports": [
+            {
+              "path": "net/http",
+              "symbols": [
+                "Client.CloseIdleConnections",
+                "Client.Do",
+                "Client.Get",
+                "Client.Head",
+                "Client.Post",
+                "Client.PostForm",
+                "ClientConn.Close",
+                "ClientConn.RoundTrip",
+                "Get",
+                "Head",
+                "Post",
+                "PostForm",
+                "Transport.CloseIdleConnections",
+                "Transport.NewClientConn",
+                "Transport.RoundTrip",
+                "Transport.dialConn",
+                "http1ClientConn.Close",
+                "http1ClientConn.RoundTrip",
+                "persistConn.addTLS"
+              ]
+            }
+          ]
+        },
+        "database_specific": {
+          "source": "https://vuln.go.dev/ID/GO-2026-7049.json"
+        }
+      }
+    ],
+    "schema_version": "1.9.3",
+    "credits": [
+      {
+        "name": "Dickson Wu (SEAL & CertiK)"
+      }
+    ]
+  }
+]

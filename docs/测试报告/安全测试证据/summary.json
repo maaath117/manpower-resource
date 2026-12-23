@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-17",
+  "files": 34,
+  "components": 217,
+  "runtimeFiles": 74,
+  "python": 18,
+  "goQueries": 118,
+  "goMatches": 28,
+  "goAdvisories": 21,
+  "goAffected": 6,
+  "modelDigest": "183715c435899236895da3869489cc30ac241476b4971a20285b1a462818a5b4"
+}

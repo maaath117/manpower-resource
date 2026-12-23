@@ -1,0 +1,2763 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:47458f8c-92ff-4219-bd88-9bd25a5d2d55",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "跨公司员工入职材料协同智能体",
+      "bom-ref": "project-local",
+      "version": "local-20261217"
+    }
+  },
+  "components": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-doc@0.0.7",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.23",
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.10.23",
+      "purl": "pkg:pypi/certifi@2026.10.23",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastapi@0.165.0",
+      "purl": "pkg:pypi/fastapi@0.165.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx@0.28.1",
+      "purl": "pkg:pypi/httpx@0.28.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.20",
+      "purl": "pkg:pypi/idna@3.20",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.45.2",
+      "type": "library",
+      "bom-ref": "pkg:pypi/opentelemetry-api@1.45.2",
+      "purl": "pkg:pypi/opentelemetry-api@1.45.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.3",
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.14.3",
+      "purl": "pkg:pypi/pydantic@2.14.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.4",
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.4",
+      "purl": "pkg:pypi/pydantic-core@2.50.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/starlette@1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "PSF-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvicorn@0.54.0",
+      "purl": "pkg:pypi/uvicorn@0.54.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "version": "v1.27.4",
+      "type": "library",
+      "bom-ref": "go:stdlib@v1.27.4",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/cloudflare/cloudflared",
+      "version": "v0.0.0-20261117132858-518d7f7969b7+dirty",
+      "type": "library",
+      "bom-ref": "go:github.com/cloudflare/cloudflared@v0.0.0-20261117132858-518d7f7969b7+dirty",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/BurntSushi/toml",
+      "version": "v1.2.0",
+      "type": "library",
+      "bom-ref": "go:github.com/BurntSushi/toml@v1.2.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/beorn7/perks",
+      "version": "v1.0.1",
+      "type": "library",
+      "bom-ref": "go:github.com/beorn7/perks@v1.0.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/cespare/xxhash/v2",
+      "version": "v2.3.0",
+      "type": "library",
+      "bom-ref": "go:github.com/cespare/xxhash/v2@v2.3.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/cloudflare/backoff",
+      "version": "v0.0.0-20240920015135-e46b80a3a7d0",
+      "type": "library",
+      "bom-ref": "go:github.com/cloudflare/backoff@v0.0.0-20240920015135-e46b80a3a7d0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/coreos/go-oidc/v3",
+      "version": "v3.17.0",
+      "type": "library",
+      "bom-ref": "go:github.com/coreos/go-oidc/v3@v3.17.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/coreos/go-systemd/v22",
+      "version": "v22.5.0",
+      "type": "library",
+      "bom-ref": "go:github.com/coreos/go-systemd/v22@v22.5.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/cpuguy83/go-md2man/v2",
+      "version": "v2.0.0",
+      "type": "library",
+      "bom-ref": "go:github.com/cpuguy83/go-md2man/v2@v2.0.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/facebookgo/grace",
+      "version": "v0.0.0-20180706040059-75cf19382434",
+      "type": "library",
+      "bom-ref": "go:github.com/facebookgo/grace@v0.0.0-20180706040059-75cf19382434",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/fsnotify/fsnotify",
+      "version": "v1.4.9",
+      "type": "library",
+      "bom-ref": "go:github.com/fsnotify/fsnotify@v1.4.9",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/getsentry/sentry-go",
+      "version": "v0.43.0",
+      "type": "library",
+      "bom-ref": "go:github.com/getsentry/sentry-go@v0.43.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-chi/chi/v5",
+      "version": "v5.5.0",
+      "type": "library",
+      "bom-ref": "go:github.com/go-chi/chi/v5@v5.5.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-chi/cors",
+      "version": "v1.2.1",
+      "type": "library",
+      "bom-ref": "go:github.com/go-chi/cors@v1.2.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-jose/go-jose/v4",
+      "version": "v4.1.6",
+      "type": "library",
+      "bom-ref": "go:github.com/go-jose/go-jose/v4@v4.1.6",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-logr/logr",
+      "version": "v1.4.4",
+      "type": "library",
+      "bom-ref": "go:github.com/go-logr/logr@v1.4.4",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-logr/stdr",
+      "version": "v1.2.2",
+      "type": "library",
+      "bom-ref": "go:github.com/go-logr/stdr@v1.2.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-ole/go-ole",
+      "version": "v1.2.6",
+      "type": "library",
+      "bom-ref": "go:github.com/go-ole/go-ole@v1.2.6",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gobwas/httphead",
+      "version": "v0.1.0",
+      "type": "library",
+      "bom-ref": "go:github.com/gobwas/httphead@v0.1.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gobwas/pool",
+      "version": "v0.2.1",
+      "type": "library",
+      "bom-ref": "go:github.com/gobwas/pool@v0.2.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gobwas/ws",
+      "version": "v1.2.1",
+      "type": "library",
+      "bom-ref": "go:github.com/gobwas/ws@v1.2.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/google/gopacket",
+      "version": "v1.1.19",
+      "type": "library",
+      "bom-ref": "go:github.com/google/gopacket@v1.1.19",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/google/uuid",
+      "version": "v1.6.0",
+      "type": "library",
+      "bom-ref": "go:github.com/google/uuid@v1.6.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gorilla/websocket",
+      "version": "v1.5.3",
+      "type": "library",
+      "bom-ref": "go:github.com/gorilla/websocket@v1.5.3",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+      "version": "v2.29.0",
+      "type": "library",
+      "bom-ref": "go:github.com/grpc-ecosystem/grpc-gateway/v2@v2.29.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/json-iterator/go",
+      "version": "v1.1.12",
+      "type": "library",
+      "bom-ref": "go:github.com/json-iterator/go@v1.1.12",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/klauspost/compress",
+      "version": "v1.20.3",
+      "type": "library",
+      "bom-ref": "go:github.com/klauspost/compress@v1.20.3",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-colorable",
+      "version": "v0.1.13",
+      "type": "library",
+      "bom-ref": "go:github.com/mattn/go-colorable@v0.1.13",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-isatty",
+      "version": "v0.0.20",
+      "type": "library",
+      "bom-ref": "go:github.com/mattn/go-isatty@v0.0.20",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mitchellh/go-homedir",
+      "version": "v1.1.0",
+      "type": "library",
+      "bom-ref": "go:github.com/mitchellh/go-homedir@v1.1.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/modern-go/concurrent",
+      "version": "v0.0.0-20180306012644-bacd9c7ef1dd",
+      "type": "library",
+      "bom-ref": "go:github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/modern-go/reflect2",
+      "version": "v1.0.2",
+      "type": "library",
+      "bom-ref": "go:github.com/modern-go/reflect2@v1.0.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/munnerz/goautoneg",
+      "version": "v0.0.0-20191010083416-a7dc8b61c822",
+      "type": "library",
+      "bom-ref": "go:github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pkg/errors",
+      "version": "v0.9.1",
+      "type": "library",
+      "bom-ref": "go:github.com/pkg/errors@v0.9.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/client_golang",
+      "version": "v1.22.0",
+      "type": "library",
+      "bom-ref": "go:github.com/prometheus/client_golang@v1.22.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/client_model",
+      "version": "v0.6.2",
+      "type": "library",
+      "bom-ref": "go:github.com/prometheus/client_model@v0.6.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/prometheus/common",
+      "version": "v0.64.0",
+      "type": "library",
+      "bom-ref": "go:github.com/prometheus/common@v0.64.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/chungthuang/quic-go",
+      "version": "v0.45.1-0.20260529212404-a9fddf436fc4",
+      "type": "library",
+      "bom-ref": "go:github.com/chungthuang/quic-go@v0.45.1-0.20260529212404-a9fddf436fc4",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/rs/zerolog",
+      "version": "v1.20.0",
+      "type": "library",
+      "bom-ref": "go:github.com/rs/zerolog@v1.20.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/russross/blackfriday/v2",
+      "version": "v2.1.0",
+      "type": "library",
+      "bom-ref": "go:github.com/russross/blackfriday/v2@v2.1.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/shirou/gopsutil/v4",
+      "version": "v4.26.3",
+      "type": "library",
+      "bom-ref": "go:github.com/shirou/gopsutil/v4@v4.26.3",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ipostelnik/cli/v2",
+      "version": "v2.3.1-0.20210324024421-b6ea8234fe3d",
+      "type": "library",
+      "bom-ref": "go:github.com/ipostelnik/cli/v2@v2.3.1-0.20210324024421-b6ea8234fe3d",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/yusufpapurcu/wmi",
+      "version": "v1.2.4",
+      "type": "library",
+      "bom-ref": "go:github.com/yusufpapurcu/wmi@v1.2.4",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/auto/sdk",
+      "version": "v1.2.1",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/auto/sdk@v1.2.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/contrib/propagators",
+      "version": "v0.22.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/contrib/propagators@v0.22.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel",
+      "version": "v1.47.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/otel@v1.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
+      "version": "v1.47.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/log",
+      "version": "v1.47.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/otel/log@v1.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/metric",
+      "version": "v1.47.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/otel/metric@v1.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/sdk",
+      "version": "v1.47.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/otel/sdk@v1.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/otel/trace",
+      "version": "v1.47.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/otel/trace@v1.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.opentelemetry.io/proto/otlp",
+      "version": "v1.11.0",
+      "type": "library",
+      "bom-ref": "go:go.opentelemetry.io/proto/otlp@v1.11.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.uber.org/automaxprocs",
+      "version": "v1.6.0",
+      "type": "library",
+      "bom-ref": "go:go.uber.org/automaxprocs@v1.6.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/crypto",
+      "version": "v0.58.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/crypto@v0.58.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/net",
+      "version": "v0.61.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/net@v0.61.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/oauth2",
+      "version": "v0.36.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/oauth2@v0.36.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/sync",
+      "version": "v0.24.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/sync@v0.24.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/sys",
+      "version": "v0.49.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/sys@v0.49.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/term",
+      "version": "v0.47.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/term@v0.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/text",
+      "version": "v0.43.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/text@v0.43.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "google.golang.org/genproto/googleapis/api",
+      "version": "v0.0.0-20260720211330-0afa2a65878a",
+      "type": "library",
+      "bom-ref": "go:google.golang.org/genproto/googleapis/api@v0.0.0-20260720211330-0afa2a65878a",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "google.golang.org/genproto/googleapis/rpc",
+      "version": "v0.0.0-20260720211330-0afa2a65878a",
+      "type": "library",
+      "bom-ref": "go:google.golang.org/genproto/googleapis/rpc@v0.0.0-20260720211330-0afa2a65878a",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "google.golang.org/grpc",
+      "version": "v1.83.2",
+      "type": "library",
+      "bom-ref": "go:google.golang.org/grpc@v1.83.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "google.golang.org/protobuf",
+      "version": "v1.36.12",
+      "type": "library",
+      "bom-ref": "go:google.golang.org/protobuf@v1.36.12",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "gopkg.in/natefinch/lumberjack.v2",
+      "version": "v2.0.0",
+      "type": "library",
+      "bom-ref": "go:gopkg.in/natefinch/lumberjack.v2@v2.0.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "gopkg.in/yaml.v2",
+      "version": "v2.4.0",
+      "type": "library",
+      "bom-ref": "go:gopkg.in/yaml.v2@v2.4.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "gopkg.in/yaml.v3",
+      "version": "v3.0.1",
+      "type": "library",
+      "bom-ref": "go:gopkg.in/yaml.v3@v3.0.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        },
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "nhooyr.io/websocket",
+      "version": "v1.8.7",
+      "type": "library",
+      "bom-ref": "go:nhooyr.io/websocket@v1.8.7",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "zombiezen.com/go/capnproto2",
+      "version": "v2.18.0+incompatible",
+      "type": "library",
+      "bom-ref": "go:zombiezen.com/go/capnproto2@v2.18.0+incompatible",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "cloudflared-direct.exe"
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "version": "v1.26.10",
+      "type": "library",
+      "bom-ref": "go:stdlib@v1.26.10",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ollama/ollama",
+      "version": "v0.40.16",
+      "type": "library",
+      "bom-ref": "go:github.com/ollama/ollama@v0.40.16",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/agnivade/levenshtein",
+      "version": "v1.1.1",
+      "type": "library",
+      "bom-ref": "go:github.com/agnivade/levenshtein@v1.1.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/aymanbagabas/go-osc52/v2",
+      "version": "v2.0.1",
+      "type": "library",
+      "bom-ref": "go:github.com/aymanbagabas/go-osc52/v2@v2.0.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/bahlo/generic-list-go",
+      "version": "v0.2.0",
+      "type": "library",
+      "bom-ref": "go:github.com/bahlo/generic-list-go@v0.2.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/buger/jsonparser",
+      "version": "v1.1.2",
+      "type": "library",
+      "bom-ref": "go:github.com/buger/jsonparser@v1.1.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/charmbracelet/bubbletea",
+      "version": "v1.3.10",
+      "type": "library",
+      "bom-ref": "go:github.com/charmbracelet/bubbletea@v1.3.10",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/charmbracelet/colorprofile",
+      "version": "v0.2.3-0.20250311203215-f60798e515dc",
+      "type": "library",
+      "bom-ref": "go:github.com/charmbracelet/colorprofile@v0.2.3-0.20250311203215-f60798e515dc",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/charmbracelet/lipgloss",
+      "version": "v1.1.0",
+      "type": "library",
+      "bom-ref": "go:github.com/charmbracelet/lipgloss@v1.1.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/charmbracelet/x/ansi",
+      "version": "v0.10.1",
+      "type": "library",
+      "bom-ref": "go:github.com/charmbracelet/x/ansi@v0.10.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/charmbracelet/x/cellbuf",
+      "version": "v0.0.13-0.20250311204145-2c3ea96c31dd",
+      "type": "library",
+      "bom-ref": "go:github.com/charmbracelet/x/cellbuf@v0.0.13-0.20250311204145-2c3ea96c31dd",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/charmbracelet/x/term",
+      "version": "v0.2.1",
+      "type": "library",
+      "bom-ref": "go:github.com/charmbracelet/x/term@v0.2.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/containerd/console",
+      "version": "v1.0.3",
+      "type": "library",
+      "bom-ref": "go:github.com/containerd/console@v1.0.3",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/d4l3k/go-bfloat16",
+      "version": "v0.0.0-20211005043715-690c3bdd05f1",
+      "type": "library",
+      "bom-ref": "go:github.com/d4l3k/go-bfloat16@v0.0.0-20211005043715-690c3bdd05f1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/emirpasic/gods/v2",
+      "version": "v2.0.0-alpha",
+      "type": "library",
+      "bom-ref": "go:github.com/emirpasic/gods/v2@v2.0.0-alpha",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/erikgeiser/coninput",
+      "version": "v0.0.0-20211004153227-1c3628e74d0f",
+      "type": "library",
+      "bom-ref": "go:github.com/erikgeiser/coninput@v0.0.0-20211004153227-1c3628e74d0f",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gabriel-vasile/mimetype",
+      "version": "v1.4.16",
+      "type": "library",
+      "bom-ref": "go:github.com/gabriel-vasile/mimetype@v1.4.16",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gin-contrib/cors",
+      "version": "v1.7.9",
+      "type": "library",
+      "bom-ref": "go:github.com/gin-contrib/cors@v1.7.9",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gin-contrib/sse",
+      "version": "v1.1.2",
+      "type": "library",
+      "bom-ref": "go:github.com/gin-contrib/sse@v1.1.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gin-gonic/gin",
+      "version": "v1.12.0",
+      "type": "library",
+      "bom-ref": "go:github.com/gin-gonic/gin@v1.12.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-playground/locales",
+      "version": "v0.14.2",
+      "type": "library",
+      "bom-ref": "go:github.com/go-playground/locales@v0.14.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-playground/universal-translator",
+      "version": "v0.18.2",
+      "type": "library",
+      "bom-ref": "go:github.com/go-playground/universal-translator@v0.18.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/go-playground/validator/v10",
+      "version": "v10.30.5",
+      "type": "library",
+      "bom-ref": "go:github.com/go-playground/validator/v10@v10.30.5",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/goccy/go-yaml",
+      "version": "v1.19.2",
+      "type": "library",
+      "bom-ref": "go:github.com/goccy/go-yaml@v1.19.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/inconshreveable/mousetrap",
+      "version": "v1.1.0",
+      "type": "library",
+      "bom-ref": "go:github.com/inconshreveable/mousetrap@v1.1.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/leodido/go-urn",
+      "version": "v1.5.0",
+      "type": "library",
+      "bom-ref": "go:github.com/leodido/go-urn@v1.5.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/lucasb-eyer/go-colorful",
+      "version": "v1.2.0",
+      "type": "library",
+      "bom-ref": "go:github.com/lucasb-eyer/go-colorful@v1.2.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mailru/easyjson",
+      "version": "v0.7.7",
+      "type": "library",
+      "bom-ref": "go:github.com/mailru/easyjson@v0.7.7",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-isatty",
+      "version": "v0.0.24",
+      "type": "library",
+      "bom-ref": "go:github.com/mattn/go-isatty@v0.0.24",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-localereader",
+      "version": "v0.0.2-0.20220822084737-6bae6c923850",
+      "type": "library",
+      "bom-ref": "go:github.com/mattn/go-localereader@v0.0.2-0.20220822084737-6bae6c923850",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-runewidth",
+      "version": "v0.0.16",
+      "type": "library",
+      "bom-ref": "go:github.com/mattn/go-runewidth@v0.0.16",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mattn/go-sqlite3",
+      "version": "v1.14.52",
+      "type": "library",
+      "bom-ref": "go:github.com/mattn/go-sqlite3@v1.14.52",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/muesli/ansi",
+      "version": "v0.0.0-20230316100256-276c6243b2f6",
+      "type": "library",
+      "bom-ref": "go:github.com/muesli/ansi@v0.0.0-20230316100256-276c6243b2f6",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/muesli/cancelreader",
+      "version": "v0.2.2",
+      "type": "library",
+      "bom-ref": "go:github.com/muesli/cancelreader@v0.2.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/muesli/termenv",
+      "version": "v0.16.0",
+      "type": "library",
+      "bom-ref": "go:github.com/muesli/termenv@v0.16.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/olekukonko/tablewriter",
+      "version": "v0.0.5",
+      "type": "library",
+      "bom-ref": "go:github.com/olekukonko/tablewriter@v0.0.5",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pelletier/go-toml/v2",
+      "version": "v2.4.3",
+      "type": "library",
+      "bom-ref": "go:github.com/pelletier/go-toml/v2@v2.4.3",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pkg/browser",
+      "version": "v0.0.0-20240102092130-5ac0b6a4141c",
+      "type": "library",
+      "bom-ref": "go:github.com/pkg/browser@v0.0.0-20240102092130-5ac0b6a4141c",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/quic-go/qpack",
+      "version": "v0.6.0",
+      "type": "library",
+      "bom-ref": "go:github.com/quic-go/qpack@v0.6.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/quic-go/quic-go",
+      "version": "v0.64.1",
+      "type": "library",
+      "bom-ref": "go:github.com/quic-go/quic-go@v0.64.1",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/rivo/uniseg",
+      "version": "v0.4.7",
+      "type": "library",
+      "bom-ref": "go:github.com/rivo/uniseg@v0.4.7",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/spf13/cobra",
+      "version": "v1.7.0",
+      "type": "library",
+      "bom-ref": "go:github.com/spf13/cobra@v1.7.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/spf13/pflag",
+      "version": "v1.0.5",
+      "type": "library",
+      "bom-ref": "go:github.com/spf13/pflag@v1.0.5",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ugorji/go/codec",
+      "version": "v1.3.2",
+      "type": "library",
+      "bom-ref": "go:github.com/ugorji/go/codec@v1.3.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/wk8/go-ordered-map/v2",
+      "version": "v2.1.8",
+      "type": "library",
+      "bom-ref": "go:github.com/wk8/go-ordered-map/v2@v2.1.8",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/x448/float16",
+      "version": "v0.8.4",
+      "type": "library",
+      "bom-ref": "go:github.com/x448/float16@v0.8.4",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/xo/terminfo",
+      "version": "v0.0.0-20220910002029-abceb7e1c41e",
+      "type": "library",
+      "bom-ref": "go:github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "go.mongodb.org/mongo-driver/v2",
+      "version": "v2.9.2",
+      "type": "library",
+      "bom-ref": "go:go.mongodb.org/mongo-driver/v2@v2.9.2",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/image",
+      "version": "v0.47.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/image@v0.47.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/mod",
+      "version": "v0.42.0",
+      "type": "library",
+      "bom-ref": "go:golang.org/x/mod@v0.42.0",
+      "properties": [
+        {
+          "name": "binary",
+          "value": "ollama.exe"
+        }
+      ]
+    },
+    {
+      "name": "ollama.exe",
+      "version": "0.40.16",
+      "type": "application",
+      "bom-ref": "ollama.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4ccefcbfecc50fb6526471adabbc20869dd614e29e351120b15083cb174b0b8a"
+        }
+      ]
+    },
+    {
+      "name": "cloudflared-direct.exe",
+      "version": "2026.11.1",
+      "type": "application",
+      "bom-ref": "cloudflared-direct.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "341deda3db5ec498a0482254d6c38c0b7cf01a30c37bb5dd95d2216d08955e35"
+        }
+      ]
+    },
+    {
+      "name": "cloudflared-windows-amd64.exe",
+      "type": "application",
+      "bom-ref": "cloudflared-windows-amd64.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a62f606dfcba6bd574a624d124b8ae773094208ee022c2b6b103493ac322b36e"
+        }
+      ]
+    },
+    {
+      "name": "CPP_HTTPLIB_LICENSE",
+      "type": "file",
+      "bom-ref": "runtime/ollama/CPP_HTTPLIB_LICENSE",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bb546eae5924d8ee842e0e567e6d533c5824bdebccf605f99a5b3429034e6697"
+        }
+      ]
+    },
+    {
+      "name": "ggml-base.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-base.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "db03afde2e16f420308da15b4cfe635c074de64b63fae5295bd9387e13938f15"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-alderlake.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-alderlake.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "092475875a059e0ac1e4906c8890460f14f00d4e521b6d05b9babd496929650c"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-cannonlake.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-cannonlake.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3fa1f4dca122c68d623488f8fc3cd24edca071a18c059618b579b05c22654b24"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-cascadelake.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-cascadelake.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c346b00167598ca2a2e800d6fdee19c16ea5bdb7ff25f1167089f66ff734b5a5"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-cooperlake.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-cooperlake.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "918cef1ea254344d488d471412a257ac08b24c2f9753d1e07d53b0e86a2eea1a"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-haswell.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-haswell.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2467240d662c9feeb0149b610847c3e19237125c3c883a3c8996395752d733ef"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-icelake.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-icelake.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fb9b410e438349fac10057882cc3d544e360c7ded0f44f702051a57822ce59e9"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-ivybridge.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-ivybridge.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3a4009f2fb6ef133e955bbb6c0e81d64b7d753f2ba90f6f9467a0b6eaaf2f737"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-piledriver.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-piledriver.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c119b15de9a82cae5859607473cafccdef13add57a61d2ae820a4e0310350853"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-sandybridge.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-sandybridge.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51b511c00a44eacd9e6ed1c0cc962c645bead314b599fef9d482b15ec1f6924a"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-sapphirerapids.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-sapphirerapids.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97f462aacef33f3b2927171690fbe14d9cd0e4f81e26bd490cad121c3255bebd"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-skylakex.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-skylakex.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "15af05a72409bedce852566d1c2cc0d775f0f32ddecd37ea261fd4e2d72c3efd"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-sse42.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-sse42.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "52260f6f92a7c2c323879edf31971ec729e2305e25a50728991a7083cde7b1cb"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-x64.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-x64.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a18390c75b37c9fe47bba82bb4520eb2d3efb3347fb62d7d777101d4902fa191"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cpu-zen4.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml-cpu-zen4.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0148f862676979d576a005174484553de9a48ebe6b774264bbc1d40e30a8feaa"
+        }
+      ]
+    },
+    {
+      "name": "ggml.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/ggml.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91c9624eafab84f83e5b3a2fb9c4d782c0488f6c8b41e8c7d6f7faa01a925456"
+        }
+      ]
+    },
+    {
+      "name": "GO_LICENSE",
+      "type": "file",
+      "bom-ref": "runtime/ollama/GO_LICENSE",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4285a95875d7a3ae3790910d59ee88f82339d0ba37b1cbadde4124113bd04308"
+        }
+      ]
+    },
+    {
+      "name": "libc++.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libc++.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "85ada5da19e982f7e3f85dca8d6085ea24bdeb3089681f6afea23d765e7c654f"
+        }
+      ]
+    },
+    {
+      "name": "libllama-common.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libllama-common.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c3e22d0a7a8933366321f842a89fd35047ae94106423d52d1baeeb481d90e310"
+        }
+      ]
+    },
+    {
+      "name": "libllama-quantize-impl.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libllama-quantize-impl.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e01b84d2b6dcaf69a51866b25d4c1283d215ffc5a834197f4d1be4194feadeb3"
+        }
+      ]
+    },
+    {
+      "name": "libllama-server-impl.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libllama-server-impl.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d553e971fc48f08d919eb016b73116c73af0aff82074e2b622ba3ee9d5fe95f2"
+        }
+      ]
+    },
+    {
+      "name": "libllama.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libllama.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8831be8f308bfdd5971a56412814a7eebce2dfc4d504b7944e1a676799313c3e"
+        }
+      ]
+    },
+    {
+      "name": "libmtmd.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libmtmd.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eaa1dc8ecfb55f9923d497025deab556fe4404b180cafafbc70c54dc5da1dc33"
+        }
+      ]
+    },
+    {
+      "name": "libomp.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libomp.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91fd3667e8202fc064703f20d85fe29648b457fda7ff6e0ba56f92ddeca0f298"
+        }
+      ]
+    },
+    {
+      "name": "libunwind.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libunwind.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "64ccdbf0452354dc0571801182793d9e450a730655b161b8bdd07f41a6605899"
+        }
+      ]
+    },
+    {
+      "name": "libwinpthread-1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/libwinpthread-1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "624e19cb7cb48b0883bef55525d78ac35caa8668cbe243a8d9e9d2a90a01d62c"
+        }
+      ]
+    },
+    {
+      "name": "llama-quantize.exe",
+      "type": "file",
+      "bom-ref": "runtime/ollama/llama-quantize.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5249e76473101e0adbea5a8fd115888cd92c5a7a6268c7965ffbe155b43e3361"
+        }
+      ]
+    },
+    {
+      "name": "llama-server.exe",
+      "type": "file",
+      "bom-ref": "runtime/ollama/llama-server.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "740af7a7897cc7848cc9d8ee58e91889c10341f364c437f9b62bf4e254b4e7ac"
+        }
+      ]
+    },
+    {
+      "name": "LLAMA_CPP_LICENSE",
+      "type": "file",
+      "bom-ref": "runtime/ollama/LLAMA_CPP_LICENSE",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285"
+        }
+      ]
+    },
+    {
+      "name": "LLAMA_CPP_VENDORS_LICENSE",
+      "type": "file",
+      "bom-ref": "runtime/ollama/LLAMA_CPP_VENDORS_LICENSE",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7547ae6372a35e7382898dd9f5519ebc16e93095f69c2466b5b74b617c33d4da"
+        }
+      ]
+    },
+    {
+      "name": "concrt140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/concrt140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1764abcdb8568abdb4c0796edbef01d3de17608c2867c89c0382b4f40c93035a"
+        }
+      ]
+    },
+    {
+      "name": "cublas64_12.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/cublas64_12.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4e63c9d455e0e6b2cdd0b03c8f8025ccf4e73414e76bc5d15115cee0f76fb6f8"
+        }
+      ]
+    },
+    {
+      "name": "cublasLt64_12.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/cublasLt64_12.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a69a96d8dbfed4219bfe4013b9848c76dc77e994e15e04c6d58d30749794dda8"
+        }
+      ]
+    },
+    {
+      "name": "cudart64_12.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/cudart64_12.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82bf2c2f6137b40f2680be76ac12875569fab7c1660b0361fca2dde0f8f4ba53"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cuda.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/ggml-cuda.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "372fd20723a0ff6cef949e7d9250057768de7e6fefe794a6c377d981f48aa7ba"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/msvcp140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f8f121e1b84a249f66cafa0fa7694d7dd5358425058c5d5f8ba133ed96abbd01"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/msvcp140_1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "911e0c5aa7bc8017aea4cdb9521e257fe75b9c93b80ddd5613ee8bcfd1fae5cc"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_2.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/msvcp140_2.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ec9dff7c3d8f43be018aa3d765e6c5525c5926f30850d4616d26c317fa88439"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_atomic_wait.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/msvcp140_atomic_wait.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9654efeafe5b5feb7aa9c560527e3fc38dac70b5360a3c64a69991ce015c4259"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_codecvt_ids.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/msvcp140_codecvt_ids.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "164e9cee27112bef1c0a85661740b9ebdbfac672513e6d793963be74c2b240b6"
+        }
+      ]
+    },
+    {
+      "name": "vccorlib140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/vccorlib140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f5c12098651a237883fb081aeec2f3ad44a2a1d12ab49d78fb0c27d74773d7e3"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/vcruntime140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8ed8c9b031ab83b96a39b9ded028d8d0c0280b450129387b0d183ccae484611f"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/vcruntime140_1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68c11e69f0f05aa7453ff6705b746e440d6b6ee2daacc04061e886f365ea1f4c"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_threads.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v12/vcruntime140_threads.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d391071743998720c916f4b4f9609a4c4dc0c06760812811c53b01b64d492b5f"
+        }
+      ]
+    },
+    {
+      "name": "concrt140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/concrt140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0035901d8058ae8a8efbda67017a80553e047cd47ddf8dee061817bd2bce87ec"
+        }
+      ]
+    },
+    {
+      "name": "cublas64_13.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/cublas64_13.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "802f69465b29ade6ad557677ef4b21f9072d9ff5fb625fc3edfc77f5588bf35b"
+        }
+      ]
+    },
+    {
+      "name": "cublasLt64_13.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/cublasLt64_13.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bed06f0576f448f5ab047b6113b6808734d80333887d36152af2bb9909b39252"
+        }
+      ]
+    },
+    {
+      "name": "cudart64_13.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/cudart64_13.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1f0008fff567190b8eeb29380a9e489442d04032e24700c3cf6105c2145a9b0b"
+        }
+      ]
+    },
+    {
+      "name": "ggml-cuda.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/ggml-cuda.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e049af64ff7aacc1f0389ec6b65cf482903440c2252f4d5779e9ba317abffde"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/msvcp140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "41185f63480f22911899550df7e7b11d34e7066eb27257f07d4bf8e57631288d"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/msvcp140_1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d3509224f9a2cd68cfb12b913d178986535d9f35eea8b2046b951c281a8f1cbb"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_2.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/msvcp140_2.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d8fd27212736a81f8d00597900254a74ceca575eb230d41595b2e79acecafb8c"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_atomic_wait.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/msvcp140_atomic_wait.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8e74d66e04abf101f627a53c68aa226a68b86d73be01ae08fab4c8c53d01f605"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_codecvt_ids.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/msvcp140_codecvt_ids.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c6573603fc6f4a5ac031e8f587897c3aac5f2589aa975490b107ae26248601f3"
+        }
+      ]
+    },
+    {
+      "name": "nvJitLink_130_0.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/nvJitLink_130_0.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d3e6f5949ef47935a450ea1c55d88f05844429c293901f5179974c56a7f80e66"
+        }
+      ]
+    },
+    {
+      "name": "nvrtc-builtins64_130.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/nvrtc-builtins64_130.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1f60f606f597fe8f64c74247fda91c29ec71aa83b1832c503809bada9bac4e1d"
+        }
+      ]
+    },
+    {
+      "name": "nvrtc64_130_0.alt.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/nvrtc64_130_0.alt.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a00978c80a77eda3bec703e89e8f41c7a89a0b2ca6668ef040904e001308ccaf"
+        }
+      ]
+    },
+    {
+      "name": "nvrtc64_130_0.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/nvrtc64_130_0.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "25fe8b120bf64badd1759f091b6624873d96171cbecbe5392f52c4fa1784bc32"
+        }
+      ]
+    },
+    {
+      "name": "vccorlib140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/vccorlib140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8ae8692afac6861dcb5a405e206045eb6c773b58b0fc89206e6ef0c8f6916861"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/vcruntime140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4579c5daac53af96d149909e4489e6d0b11e9a36a6bb5e24c51556a5160153bf"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/vcruntime140_1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d51bd9b280a29f8d02a5af621db2dd654082ed0e0629a7513cbf9e00e6c960ce"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_threads.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/cuda_v13/vcruntime140_threads.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "981927520485ae5b2547469d94243c35769ca620c52731b74966c147ab200e9d"
+        }
+      ]
+    },
+    {
+      "name": "concrt140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/concrt140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef486e756030c4f4986c0cff0b493c79fb222153c7026755acf79b9b8a0aa78d"
+        }
+      ]
+    },
+    {
+      "name": "ggml-vulkan.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/ggml-vulkan.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f8dda9c3bd0c40660de14518152899c0366a7b4f5c3deb773b2cf0265dbefbf6"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/msvcp140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b595583d0f17f610a58f39fa489d98101974eedede416fc6d753a1e6d4e7a750"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/msvcp140_1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "18c3aed59e6470ca385b238f869304254485a6846f74b54dbce8f495330c0b15"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_2.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/msvcp140_2.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f3cb172556883854c23aa1790283afd362d2b1d69342050b9d717d173981aae0"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_atomic_wait.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/msvcp140_atomic_wait.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "30594360d0f76463a845dad4d3c9f97c71595487cf78327e24ce3bb6daeed22c"
+        }
+      ]
+    },
+    {
+      "name": "msvcp140_codecvt_ids.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/msvcp140_codecvt_ids.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce15cf4d1aca22a05f628d5b0ed93ecbe583260c24ee86c694f49566e15edb25"
+        }
+      ]
+    },
+    {
+      "name": "vccorlib140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/vccorlib140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bd9dba0792bf3e76ca3c25059236585c31c6e46e1445d7984b28a3b23aba85c9"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/vcruntime140.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7106010378bb3a2aee5c3338627a9bdaed249d0201ce723ba1e3947a4c9f2d6"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/vcruntime140_1.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "baa392adf2e28e9ea383f23d9590d76e6da042cf600f097af43aba53cf56e1cb"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_threads.dll",
+      "type": "file",
+      "bom-ref": "runtime/ollama/vulkan/vcruntime140_threads.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "02f310095f9f0de2d85398b5ca037c0ca607251a2795005283343bf7c134ec30"
+        }
+      ]
+    },
+    {
+      "name": "Qwen2.5",
+      "version": "1.5b",
+      "type": "machine-learning-model",
+      "bom-ref": "model",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "183715c435899236895da3869489cc30ac241476b4971a20285b1a462818a5b4"
+        }
+      ]
+    },
+    {
+      "name": "CPython",
+      "version": "3.14.6",
+      "type": "application",
+      "bom-ref": "python"
+    },
+    {
+      "name": "SQLite",
+      "version": "3.50.4",
+      "type": "library",
+      "bom-ref": "sqlite"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ollama.exe",
+      "dependsOn": [
+        "go:github.com/google/uuid@v1.6.0",
+        "go:github.com/klauspost/compress@v1.20.3",
+        "go:golang.org/x/crypto@v0.58.0",
+        "go:golang.org/x/net@v0.61.0",
+        "go:golang.org/x/sync@v0.24.0",
+        "go:golang.org/x/sys@v0.49.0",
+        "go:golang.org/x/term@v0.47.0",
+        "go:golang.org/x/text@v0.43.0",
+        "go:google.golang.org/protobuf@v1.36.12",
+        "go:gopkg.in/yaml.v3@v3.0.1",
+        "go:stdlib@v1.26.10",
+        "go:github.com/ollama/ollama@v0.40.16",
+        "go:github.com/agnivade/levenshtein@v1.1.1",
+        "go:github.com/aymanbagabas/go-osc52/v2@v2.0.1",
+        "go:github.com/bahlo/generic-list-go@v0.2.0",
+        "go:github.com/buger/jsonparser@v1.1.2",
+        "go:github.com/charmbracelet/bubbletea@v1.3.10",
+        "go:github.com/charmbracelet/colorprofile@v0.2.3-0.20250311203215-f60798e515dc",
+        "go:github.com/charmbracelet/lipgloss@v1.1.0",
+        "go:github.com/charmbracelet/x/ansi@v0.10.1",
+        "go:github.com/charmbracelet/x/cellbuf@v0.0.13-0.20250311204145-2c3ea96c31dd",
+        "go:github.com/charmbracelet/x/term@v0.2.1",
+        "go:github.com/containerd/console@v1.0.3",
+        "go:github.com/d4l3k/go-bfloat16@v0.0.0-20211005043715-690c3bdd05f1",
+        "go:github.com/emirpasic/gods/v2@v2.0.0-alpha",
+        "go:github.com/erikgeiser/coninput@v0.0.0-20211004153227-1c3628e74d0f",
+        "go:github.com/gabriel-vasile/mimetype@v1.4.16",
+        "go:github.com/gin-contrib/cors@v1.7.9",
+        "go:github.com/gin-contrib/sse@v1.1.2",
+        "go:github.com/gin-gonic/gin@v1.12.0",
+        "go:github.com/go-playground/locales@v0.14.2",
+        "go:github.com/go-playground/universal-translator@v0.18.2",
+        "go:github.com/go-playground/validator/v10@v10.30.5",
+        "go:github.com/goccy/go-yaml@v1.19.2",
+        "go:github.com/inconshreveable/mousetrap@v1.1.0",
+        "go:github.com/leodido/go-urn@v1.5.0",
+        "go:github.com/lucasb-eyer/go-colorful@v1.2.0",
+        "go:github.com/mailru/easyjson@v0.7.7",
+        "go:github.com/mattn/go-isatty@v0.0.24",
+        "go:github.com/mattn/go-localereader@v0.0.2-0.20220822084737-6bae6c923850",
+        "go:github.com/mattn/go-runewidth@v0.0.16",
+        "go:github.com/mattn/go-sqlite3@v1.14.52",
+        "go:github.com/muesli/ansi@v0.0.0-20230316100256-276c6243b2f6",
+        "go:github.com/muesli/cancelreader@v0.2.2",
+        "go:github.com/muesli/termenv@v0.16.0",
+        "go:github.com/olekukonko/tablewriter@v0.0.5",
+        "go:github.com/pelletier/go-toml/v2@v2.4.3",
+        "go:github.com/pkg/browser@v0.0.0-20240102092130-5ac0b6a4141c",
+        "go:github.com/quic-go/qpack@v0.6.0",
+        "go:github.com/quic-go/quic-go@v0.64.1",
+        "go:github.com/rivo/uniseg@v0.4.7",
+        "go:github.com/spf13/cobra@v1.7.0",
+        "go:github.com/spf13/pflag@v1.0.5",
+        "go:github.com/ugorji/go/codec@v1.3.2",
+        "go:github.com/wk8/go-ordered-map/v2@v2.1.8",
+        "go:github.com/x448/float16@v0.8.4",
+        "go:github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+        "go:go.mongodb.org/mongo-driver/v2@v2.9.2",
+        "go:golang.org/x/image@v0.47.0",
+        "go:golang.org/x/mod@v0.42.0"
+      ]
+    },
+    {
+      "ref": "cloudflared-direct.exe",
+      "dependsOn": [
+        "go:stdlib@v1.27.4",
+        "go:github.com/cloudflare/cloudflared@v0.0.0-20261117132858-518d7f7969b7+dirty",
+        "go:github.com/BurntSushi/toml@v1.2.0",
+        "go:github.com/beorn7/perks@v1.0.1",
+        "go:github.com/cespare/xxhash/v2@v2.3.0",
+        "go:github.com/cloudflare/backoff@v0.0.0-20240920015135-e46b80a3a7d0",
+        "go:github.com/coreos/go-oidc/v3@v3.17.0",
+        "go:github.com/coreos/go-systemd/v22@v22.5.0",
+        "go:github.com/cpuguy83/go-md2man/v2@v2.0.0",
+        "go:github.com/facebookgo/grace@v0.0.0-20180706040059-75cf19382434",
+        "go:github.com/fsnotify/fsnotify@v1.4.9",
+        "go:github.com/getsentry/sentry-go@v0.43.0",
+        "go:github.com/go-chi/chi/v5@v5.5.0",
+        "go:github.com/go-chi/cors@v1.2.1",
+        "go:github.com/go-jose/go-jose/v4@v4.1.6",
+        "go:github.com/go-logr/logr@v1.4.4",
+        "go:github.com/go-logr/stdr@v1.2.2",
+        "go:github.com/go-ole/go-ole@v1.2.6",
+        "go:github.com/gobwas/httphead@v0.1.0",
+        "go:github.com/gobwas/pool@v0.2.1",
+        "go:github.com/gobwas/ws@v1.2.1",
+        "go:github.com/google/gopacket@v1.1.19",
+        "go:github.com/google/uuid@v1.6.0",
+        "go:github.com/gorilla/websocket@v1.5.3",
+        "go:github.com/grpc-ecosystem/grpc-gateway/v2@v2.29.0",
+        "go:github.com/json-iterator/go@v1.1.12",
+        "go:github.com/klauspost/compress@v1.20.3",
+        "go:github.com/mattn/go-colorable@v0.1.13",
+        "go:github.com/mattn/go-isatty@v0.0.20",
+        "go:github.com/mitchellh/go-homedir@v1.1.0",
+        "go:github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+        "go:github.com/modern-go/reflect2@v1.0.2",
+        "go:github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+        "go:github.com/pkg/errors@v0.9.1",
+        "go:github.com/prometheus/client_golang@v1.22.0",
+        "go:github.com/prometheus/client_model@v0.6.2",
+        "go:github.com/prometheus/common@v0.64.0",
+        "go:github.com/chungthuang/quic-go@v0.45.1-0.20260529212404-a9fddf436fc4",
+        "go:github.com/rs/zerolog@v1.20.0",
+        "go:github.com/russross/blackfriday/v2@v2.1.0",
+        "go:github.com/shirou/gopsutil/v4@v4.26.3",
+        "go:github.com/ipostelnik/cli/v2@v2.3.1-0.20210324024421-b6ea8234fe3d",
+        "go:github.com/yusufpapurcu/wmi@v1.2.4",
+        "go:go.opentelemetry.io/auto/sdk@v1.2.1",
+        "go:go.opentelemetry.io/contrib/propagators@v0.22.0",
+        "go:go.opentelemetry.io/otel@v1.47.0",
+        "go:go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.47.0",
+        "go:go.opentelemetry.io/otel/log@v1.47.0",
+        "go:go.opentelemetry.io/otel/metric@v1.47.0",
+        "go:go.opentelemetry.io/otel/sdk@v1.47.0",
+        "go:go.opentelemetry.io/otel/trace@v1.47.0",
+        "go:go.opentelemetry.io/proto/otlp@v1.11.0",
+        "go:go.uber.org/automaxprocs@v1.6.0",
+        "go:golang.org/x/crypto@v0.58.0",
+        "go:golang.org/x/net@v0.61.0",
+        "go:golang.org/x/oauth2@v0.36.0",
+        "go:golang.org/x/sync@v0.24.0",
+        "go:golang.org/x/sys@v0.49.0",
+        "go:golang.org/x/term@v0.47.0",
+        "go:golang.org/x/text@v0.43.0",
+        "go:google.golang.org/genproto/googleapis/api@v0.0.0-20260720211330-0afa2a65878a",
+        "go:google.golang.org/genproto/googleapis/rpc@v0.0.0-20260720211330-0afa2a65878a",
+        "go:google.golang.org/grpc@v1.83.2",
+        "go:google.golang.org/protobuf@v1.36.12",
+        "go:gopkg.in/natefinch/lumberjack.v2@v2.0.0",
+        "go:gopkg.in/yaml.v2@v2.4.0",
+        "go:gopkg.in/yaml.v3@v3.0.1",
+        "go:nhooyr.io/websocket@v1.8.7",
+        "go:zombiezen.com/go/capnproto2@v2.18.0+incompatible"
+      ]
+    },
+    {
+      "ref": "project-local",
+      "dependsOn": [
+        "python",
+        "sqlite",
+        "model",
+        "ollama.exe",
+        "pkg:pypi/fastapi@0.165.0",
+        "pkg:pypi/httpx@0.28.1",
+        "pkg:pypi/pyyaml@6.0.3",
+        "pkg:pypi/uvicorn@0.54.0"
+      ]
+    }
+  ]
+}
